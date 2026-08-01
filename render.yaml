@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: ahorra-plus
+    runtime: python
+    region: ohio
+    buildCommand: pip install -r requirements.txt
+    startCommand: reflex run --env prod
+    healthCheckPath: /
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.7
+      - key: DB_URL
+        fromDatabase:
+          name: ahorra-db
+          property: connectionString
+      - key: REFLEX_ENV_MODE
+        value: prod
+      - key: PORT
+        value: 8000
+databases:
+  - name: ahorra-db
+    databaseName: ahorra_plus
+    plan: free
+    region: ohio
+    postgresMajorVersion: 16

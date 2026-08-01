@@ -1,0 +1,11 @@
+.web
+assets/external/
+.states
+*.py[cod]
+.venv/
+__pycache__/
+*.pyc
+*.db
+.env
+.web/
+.DS_Store

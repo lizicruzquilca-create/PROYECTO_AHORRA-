@@ -1,0 +1,6 @@
+reflex[db]>=0.9.0
+sqlmodel>=0.0.24
+easyocr>=1.7
+Pillow>=10.0
+pymupdf>=1.24.0
+psycopg2-binary>=2.9.9
